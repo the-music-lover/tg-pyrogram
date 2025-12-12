@@ -12,10 +12,10 @@
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="https://t.me/PyroTGFork/2" />
     <meta property="article:author" content="@PyroTGFork" />
-    <meta property="telegram:channel" content="@PyroTGFork" /><link rel="index" title="Index" href="../../../genindex.html" /><link rel="search" title="Search" href="../../../search.html" /><link rel="next" title="channels.GetForumTopicsByID" href="get-forum-topics-by-id.html" /><link rel="prev" title="channels.GetChannels" href="get-channels.html" />
+    <meta property="telegram:channel" content="@PyroTGFork" /><link rel="index" title="Index" href="../../../genindex.html" /><link rel="search" title="Search" href="../../../search.html" /><link rel="next" title="DestroyAuthKey" href="../destroy-auth-key.html" /><link rel="prev" title="users.SetSecureValueErrors" href="set-secure-value-errors.html" />
 
     <link rel="shortcut icon" href="../../../_static/favicon.ico"/><!-- Generated with Sphinx 7.2.6 and Furo 2023.09.10 -->
-        <title>channels.GetForumTopics - PyroTGFork 2.2.16 Layer 214</title>
+        <title>users.SuggestBirthday - PyroTGFork 2.2.17 Layer 220</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
     <link rel="stylesheet" type="text/css" href="../../../_static/styles/furo.css?v=135e06be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
@@ -139,7 +139,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../../../index.html"><div class="brand">PyroTGFork 2.2.16 Layer 214</div></a>
+      <a href="../../../index.html"><div class="brand">PyroTGFork 2.2.17 Layer 220</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -168,7 +168,7 @@
     <div class="pyrogram-text">PyroTGFork</div>
     </div>
     
-    <!--span class="sidebar-brand-text">PyroTGFork 2.2.16 Layer 214</span-->
+    <!--span class="sidebar-brand-text">PyroTGFork 2.2.17 Layer 220</span-->
     
 </a><form class="sidebar-search-container" method="get" action="../../../search.html" role="search">
   <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
@@ -958,32 +958,27 @@
         </div>
         <div class="article">
             <article role="main" id="furo-main-content" class="article__content">
-            <section id="channels-getforumtopics">
-<h1>channels.GetForumTopics<a class="headerlink" href="#channels-getforumtopics" title="Link to this heading">#</a></h1>
+            <section id="users-suggestbirthday">
+<h1>users.SuggestBirthday<a class="headerlink" href="#users-suggestbirthday" title="Link to this heading">#</a></h1>
 <dl class="py class">
-<dt class="sig sig-object py" id="pyrogram.raw.functions.channels.GetForumTopics">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pyrogram.raw.functions.channels.</span></span><span class="sig-name descname"><span class="pre">GetForumTopics</span></span><a class="headerlink" href="#pyrogram.raw.functions.channels.GetForumTopics" title="Link to this definition">#</a></dt>
-<dd><p>Get topics of a forum</p>
-<dl class="simple">
+<dt class="sig sig-object py" id="pyrogram.raw.functions.users.SuggestBirthday">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pyrogram.raw.functions.users.</span></span><span class="sig-name descname"><span class="pre">SuggestBirthday</span></span><a class="headerlink" href="#pyrogram.raw.functions.users.SuggestBirthday" title="Link to this definition">#</a></dt>
+<dd><dl class="simple">
 <dt>Details:</dt><dd><ul class="simple">
-<li><p>Layer: <code class="docutils literal notranslate"><span class="pre">214</span></code></p></li>
-<li><p>ID: <code class="docutils literal notranslate"><span class="pre">DE560D1</span></code></p></li>
+<li><p>Layer: <code class="docutils literal notranslate"><span class="pre">220</span></code></p></li>
+<li><p>ID: <code class="docutils literal notranslate"><span class="pre">FC533372</span></code></p></li>
 </ul>
 </dd>
 </dl>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>channel</strong> (<a class="reference internal" href="../../base/input-channel.html#pyrogram.raw.base.InputChannel" title="pyrogram.raw.base.InputChannel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">InputChannel</span></code></a>) – Supergroup</p></li>
-<li><p><strong>offset_date</strong> (<code class="docutils literal notranslate"><span class="pre">int</span></code> <code class="docutils literal notranslate"><span class="pre">32-bit</span></code>) – Offsets for pagination, for more info click here, date of the last message of the last found topic. Use 0 or any date in the future to get results from the last topic.</p></li>
-<li><p><strong>offset_id</strong> (<code class="docutils literal notranslate"><span class="pre">int</span></code> <code class="docutils literal notranslate"><span class="pre">32-bit</span></code>) – Offsets for pagination, for more info click here, ID of the last message of the last found topic (or initially 0).</p></li>
-<li><p><strong>offset_topic</strong> (<code class="docutils literal notranslate"><span class="pre">int</span></code> <code class="docutils literal notranslate"><span class="pre">32-bit</span></code>) – Offsets for pagination, for more info click here, ID of the last found topic (or initially 0).</p></li>
-<li><p><strong>limit</strong> (<code class="docutils literal notranslate"><span class="pre">int</span></code> <code class="docutils literal notranslate"><span class="pre">32-bit</span></code>) – Maximum number of results to return, see pagination. For optimal performance, the number of returned topics is chosen by the server and can be smaller than the specified limit.</p></li>
-<li><p><strong>q</strong> (<code class="docutils literal notranslate"><span class="pre">str</span></code>, <em>optional</em>) – Search query</p></li>
+<li><p><strong>id</strong> (<a class="reference internal" href="../../base/input-user.html#pyrogram.raw.base.InputUser" title="pyrogram.raw.base.InputUser"><code class="xref py py-obj docutils literal notranslate"><span class="pre">InputUser</span></code></a>) – N/A</p></li>
+<li><p><strong>birthday</strong> (<a class="reference internal" href="../../base/birthday.html#pyrogram.raw.base.Birthday" title="pyrogram.raw.base.Birthday"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Birthday</span></code></a>) – N/A</p></li>
 </ul>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
-<dd class="field-even"><p><a class="reference internal" href="../../base/messages/forum-topics.html#pyrogram.raw.base.messages.ForumTopics" title="pyrogram.raw.base.messages.ForumTopics"><code class="xref py py-obj docutils literal notranslate"><span class="pre">messages.ForumTopics</span></code></a></p>
+<dd class="field-even"><p><a class="reference internal" href="../../base/updates.html#pyrogram.raw.base.Updates" title="pyrogram.raw.base.Updates"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Updates</span></code></a></p>
 </dd>
 </dl>
 </dd></dl>
@@ -996,23 +991,23 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="get-forum-topics-by-id.html">
+          <a class="next-page" href="../destroy-auth-key.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">channels.GetForumTopicsByID</div>
+                <div class="title">DestroyAuthKey</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="get-channels.html">
+          <a class="prev-page" href="set-secure-value-errors.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">channels.GetChannels</div>
+                <div class="title">users.SetSecureValueErrors</div>
                 
               </div>
             </a>
@@ -1026,7 +1021,7 @@
           </div>
           <div class="right-details">
             <div class="icons">
-              <a class="muted-link fa-brands fa-solid fa-github fa-2x" href="https://github.com/TelegramPlayGround/pyrogram/tree/b552050" aria-label="GitHub"></a>
+              <a class="muted-link fa-brands fa-solid fa-github fa-2x" href="https://github.com/TelegramPlayGround/pyrogram/tree/ee93136" aria-label="GitHub"></a>
               <a class="muted-link fa-brands fa-solid fa-telegram fa-2x" href="https://PyroTGFork.t.me/2" aria-label="Telegram Channel"></a>
               <a class="muted-link fa-brands fa-solid fa-python fa-2x" href="https://pypi.org/project/pyrotgfork/" aria-label=""></a>
               
@@ -1048,8 +1043,8 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">channels.GetForumTopics</a><ul>
-<li><a class="reference internal" href="#pyrogram.raw.functions.channels.GetForumTopics"><code class="docutils literal notranslate"><span class="pre">GetForumTopics</span></code></a></li>
+<li><a class="reference internal" href="#">users.SuggestBirthday</a><ul>
+<li><a class="reference internal" href="#pyrogram.raw.functions.users.SuggestBirthday"><code class="docutils literal notranslate"><span class="pre">SuggestBirthday</span></code></a></li>
 </ul>
 </li>
 </ul>
