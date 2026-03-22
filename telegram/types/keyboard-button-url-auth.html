@@ -971,7 +971,7 @@
 <h1>KeyboardButtonUrlAuth<a class="headerlink" href="#keyboardbuttonurlauth" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="pyrogram.raw.types.KeyboardButtonUrlAuth">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pyrogram.raw.types.</span></span><span class="sig-name descname"><span class="pre">KeyboardButtonUrlAuth</span></span><a class="reference external" href="https://github.com/TelegramPlayGround/Pyrogram/blob/1405389/pyrogram/raw/types.py#L35-L113"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pyrogram.raw.types.KeyboardButtonUrlAuth" title="Link to this definition">#</a></dt>
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pyrogram.raw.types.</span></span><span class="sig-name descname"><span class="pre">KeyboardButtonUrlAuth</span></span><a class="reference external" href="https://github.com/TelegramPlayGround/Pyrogram/blob/e3db32f/pyrogram/raw/types/keyboard_button_url_auth.py#L35-L113"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pyrogram.raw.types.KeyboardButtonUrlAuth" title="Link to this definition">#</a></dt>
 <dd><p>Button to request a user to authorize via URL using Seamless Telegram Login. When the user clicks on such a button, messages.requestUrlAuth should be called, providing the button_id and the ID of the container message. The returned urlAuthResultRequest object will contain more details about the authorization request (request_write_access if the bot would like to send messages to the user along with the username of the bot which will be used for user authorization). Finally, the user can choose to call messages.acceptUrlAuth to get a urlAuthResultAccepted with the URL to open instead of the url of this constructor, or a urlAuthResultDefault, in which case the url of this constructor must be opened, instead. If the user refuses the authorization request but still wants to open the link, the url of this constructor must be used.</p>
 <p>Constructor of <a class="reference internal" href="../base/keyboard-button.html#pyrogram.raw.base.KeyboardButton" title="pyrogram.raw.base.KeyboardButton"><code class="xref py py-obj docutils literal notranslate"><span class="pre">KeyboardButton</span></code></a>.</p>
 <dl class="simple">
@@ -1032,7 +1032,7 @@
           </div>
           <div class="right-details">
             <div class="icons">
-              <a class="muted-link fa-brands fa-solid fa-github fa-2x" href="https://github.com/TelegramPlayGround/pyrogram/tree/1405389" aria-label="GitHub"></a>
+              <a class="muted-link fa-brands fa-solid fa-github fa-2x" href="https://github.com/TelegramPlayGround/pyrogram/tree/e3db32f" aria-label="GitHub"></a>
               <a class="muted-link fa-brands fa-solid fa-telegram fa-2x" href="https://PyroTGFork.t.me/2" aria-label="Telegram Channel"></a>
               <a class="muted-link fa-brands fa-solid fa-python fa-2x" href="https://pypi.org/project/pyrotgfork/" aria-label=""></a>
               
