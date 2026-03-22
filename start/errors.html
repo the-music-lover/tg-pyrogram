@@ -968,7 +968,7 @@
         <div class="article">
             <article role="main" id="furo-main-content" class="article__content">
             <section id="error-handling">
-<h1>Error Handling<a class="headerlink" href="#error-handling" title="Link to this heading">#</a></h1>
+<span id="handling-errors"></span><h1>Error Handling<a class="headerlink" href="#error-handling" title="Link to this heading">#</a></h1>
 <p>Errors can be correctly handled with <code class="docutils literal notranslate"><span class="pre">try...except</span></code> blocks in order to control the behaviour of your application.
 Pyrogram errors all live inside the <code class="docutils literal notranslate"><span class="pre">errors</span></code> package:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">pyrogram</span> <span class="kn">import</span> <span class="n">errors</span>
@@ -1049,11 +1049,11 @@ for example, an unknown error with error code <code class="docutils literal notr
 whole category of errors and be sure to also handle these unknown errors.</p>
 <div class="tip admonition">
 <p class="admonition-title">RPC Errors</p>
-<p>There isn’t any official list of all possible RPC errors, so the list of known errors is provided on a best-effort basis. When new methods are available, the list may be lacking since we simply don’t know what errors can raise from them. Pyrogram creates an <cite>unknown_errors.txt</cite> file in the root directory from where the <cite>Client</cite> is run.</p>
+<p>There isn’t any official list of all possible RPC errors, so the list of known errors is provided on a best-effort basis. When new methods are available, the list may be lacking since we simply don’t know what errors can raise from them. Pyrogram creates an <code class="docutils literal notranslate"><span class="pre">unknown_errors.txt</span></code> file in the root directory from where the <cite>Client</cite> is run.</p>
 </div>
 <div class="admonition-https-t-me-pyrogramchat-607757 admonition">
 <p class="admonition-title"><a class="reference external" href="https://t.me/pyrogramchat/607757">…</a></p>
-<p>If you want the file to be created in a different location, set the <code class="docutils literal notranslate"><span class="pre">PYROGRAM_LOG_UNKNOWN_ERRORS_FILENAME</span></code> to an absolute file path of your choice.</p>
+<p>If you want the file to be created in a different location, set the <code class="docutils literal notranslate"><span class="pre">PYROGRAM_LOG_UNKNOWN_ERRORS_FILENAME</span></code> environment variable to an absolute file path of your choice.</p>
 </div>
 </section>
 <section id="errors-with-values">
@@ -1111,7 +1111,7 @@ The value is stored in the <code class="docutils literal notranslate"><span clas
           </div>
           <div class="right-details">
             <div class="icons">
-              <a class="muted-link fa-brands fa-solid fa-github fa-2x" href="https://github.com/TelegramPlayGround/pyrogram/tree/6faa5fa" aria-label="GitHub"></a>
+              <a class="muted-link fa-brands fa-solid fa-github fa-2x" href="https://github.com/TelegramPlayGround/pyrogram/tree/0dbeb73" aria-label="GitHub"></a>
               <a class="muted-link fa-brands fa-solid fa-telegram fa-2x" href="https://PyroTGFork.t.me/2" aria-label="Telegram Channel"></a>
               <a class="muted-link fa-brands fa-solid fa-python fa-2x" href="https://pypi.org/project/pyrotgfork/" aria-label=""></a>
               

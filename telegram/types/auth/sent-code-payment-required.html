@@ -972,7 +972,7 @@
 <dl class="py class">
 <dt class="sig sig-object py" id="pyrogram.raw.types.auth.SentCodePaymentRequired">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pyrogram.raw.types.auth.</span></span><span class="sig-name descname"><span class="pre">SentCodePaymentRequired</span></span><a class="headerlink" href="#pyrogram.raw.types.auth.SentCodePaymentRequired" title="Link to this definition">#</a></dt>
-<dd><p>Official apps may receive this constructor, indicating that due to the high cost of SMS verification codes for the user’s country/provider, the user must purchase a Telegram Premium subscription in order to proceed with the login/signup.</p>
+<dd><p>Official apps may receive this constructor, indicating that due to the high cost of SMS verification codes for the user’s country/provider, the user must purchase a Telegram Premium subscription in order to proceed with the login/signup, see here  for more info.</p>
 <p>Constructor of <a class="reference internal" href="../../base/auth/sent-code.html#pyrogram.raw.base.auth.SentCode" title="pyrogram.raw.base.auth.SentCode"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SentCode</span></code></a>.</p>
 <dl class="simple">
 <dt>Details:</dt><dd><ul class="simple">
@@ -984,12 +984,12 @@
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>store_product</strong> (<code class="docutils literal notranslate"><span class="pre">str</span></code>) – Store identifier of the Telegram Premium subscription.</p></li>
+<li><p><strong>store_product</strong> (<code class="docutils literal notranslate"><span class="pre">str</span></code>) – For official apps, tore identifier of the Telegram Premium subscription.</p></li>
 <li><p><strong>phone_code_hash</strong> (<code class="docutils literal notranslate"><span class="pre">str</span></code>) – Phone code hash, to be stored and later re-used with auth.signIn</p></li>
 <li><p><strong>support_email_address</strong> (<code class="docutils literal notranslate"><span class="pre">str</span></code>) – An email address that can be contacted for more information about this request.</p></li>
 <li><p><strong>support_email_subject</strong> (<code class="docutils literal notranslate"><span class="pre">str</span></code>) – The mandatory subject for the email.</p></li>
-<li><p><strong>currency</strong> (<code class="docutils literal notranslate"><span class="pre">str</span></code>)</p></li>
-<li><p><strong>amount</strong> (<code class="docutils literal notranslate"><span class="pre">int</span></code> <code class="docutils literal notranslate"><span class="pre">64-bit</span></code>)</p></li>
+<li><p><strong>currency</strong> (<code class="docutils literal notranslate"><span class="pre">str</span></code>) – Three-letter ISO 4217 currency code.</p></li>
+<li><p><strong>amount</strong> (<code class="docutils literal notranslate"><span class="pre">int</span></code> <code class="docutils literal notranslate"><span class="pre">64-bit</span></code>) – Total price in the smallest units of the currency (integer, not float/double). For example, for a price of US$ 1.45 pass amount = 145. See the exp parameter in currencies.json, it shows the number of digits past the decimal point for each currency (2 for the majority of currencies).</p></li>
 </ul>
 </dd>
 </dl>
@@ -1008,7 +1008,7 @@
 <td><p>Reset the login email .</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="../../functions/auth/check-paid-auth.html#pyrogram.raw.functions.auth.CheckPaidAuth" title="pyrogram.raw.functions.auth.CheckPaidAuth"><code class="xref py py-obj docutils literal notranslate"><span class="pre">auth.CheckPaidAuth</span></code></a></p></td>
-<td><p>Details:</p></td>
+<td><p>Checks the status of a login payment.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="../../functions/account/send-change-phone-code.html#pyrogram.raw.functions.account.SendChangePhoneCode" title="pyrogram.raw.functions.account.SendChangePhoneCode"><code class="xref py py-obj docutils literal notranslate"><span class="pre">account.SendChangePhoneCode</span></code></a></p></td>
 <td><p>Verify a new phone number to associate to the current account</p></td>
@@ -1064,7 +1064,7 @@
           </div>
           <div class="right-details">
             <div class="icons">
-              <a class="muted-link fa-brands fa-solid fa-github fa-2x" href="https://github.com/TelegramPlayGround/pyrogram/tree/6faa5fa" aria-label="GitHub"></a>
+              <a class="muted-link fa-brands fa-solid fa-github fa-2x" href="https://github.com/TelegramPlayGround/pyrogram/tree/0dbeb73" aria-label="GitHub"></a>
               <a class="muted-link fa-brands fa-solid fa-telegram fa-2x" href="https://PyroTGFork.t.me/2" aria-label="Telegram Channel"></a>
               <a class="muted-link fa-brands fa-solid fa-python fa-2x" href="https://pypi.org/project/pyrotgfork/" aria-label=""></a>
               
